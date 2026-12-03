@@ -3,7 +3,7 @@
 This repository accompanies the paper:
 
 > A. S. Sadiq, "CORA-OT: A Multi-Stakeholder, Crowd-Augmented and LLM-Assisted Cyber Risk
-> Assessment Framework for Converged IT/OT Energy Infrastructure", submitted to *Computers* (MDPI), 2026.
+> Assessment Framework for Converged IT/OT Energy Infrastructure", published in *Computers* (MDPI), 2026. Sadiq, A. S. (2026). CORA-OT: A Multi-Stakeholder and Crowd-Augmented Cyber Risk Assessment Framework for Converged IT/OT Energy Infrastructure. Computers, 15(12), 913. https://doi.org/10.3390/computers15120913
 
 It contains a Python implementation of the CORA-OT formal model, the synthetic
 distribution-network case used in Section 8, a separate ground-truth simulator, and
